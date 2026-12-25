@@ -10,4 +10,4 @@ pip install -r requirements.txt
 Add a `.env` file with `EIA_API_KEY=your_key_here` (free at eia.gov/opendata).
 
 ## Progress
-See `notes/build_log.md`.
+See `docs/build_log.md`.

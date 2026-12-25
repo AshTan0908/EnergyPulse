@@ -1,0 +1,32 @@
+{
+  "run_name": "v2_no_wti",
+  "trained_at": "2026-12-25T14:24:18",
+  "features": [
+    "brent_ret_1d",
+    "henry_hub_ret_1d",
+    "brent_vol_22d",
+    "henry_hub_vol_22d"
+  ],
+  "window": 30,
+  "train_period": [
+    "1997-02-10",
+    "2017-12-05"
+  ],
+  "val_period": [
+    "2017-12-06",
+    "2022-05-25"
+  ],
+  "test_period": [
+    "2022-05-26",
+    "2026-12-14"
+  ],
+  "test_days": 1082,
+  "epochs_run": 8,
+  "best_epoch": 3,
+  "baseline_accuracy": 0.5055,
+  "logistic_regression_accuracy": 0.4972,
+  "lstm_accuracy": 0.5037,
+  "luck_band": 0.0304,
+  "lstm_share_predicted_up": 0.597,
+  "verdict": "LSTM did NOT beat the simpler methods."
+}

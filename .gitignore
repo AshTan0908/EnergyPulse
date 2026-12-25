@@ -1,0 +1,21 @@
+# secrets - never commit
+.env
+
+# virtual environment
+env/
+.venv/
+__pycache__/
+
+# data the pipeline regenerates
+data/*.csv
+
+# private docs and Office lock files
+docs/*.docx
+~$*
+
+# editor settings
+.obsidian/
+.vscode/
+
+# trained models (rebuilt by lstm_train.py)
+models/
