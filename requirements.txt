@@ -3,3 +3,8 @@ numpy
 requests
 python-dotenv
 matplotlib
+torch
+keras
+scikit-learn
+joblib
+streamlit
